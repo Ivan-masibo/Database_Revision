@@ -1,0 +1,8 @@
+--- QUESTION 1 ---
+
+CREATE DATABASE salesDB;
+
+--- QUESTION 2 ---
+
+DROP DATABASE demoDB;
+
